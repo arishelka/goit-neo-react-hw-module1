@@ -1,0 +1,25 @@
+.table {
+  width: 100%;
+  max-width: 640px;
+  border-collapse: collapse;
+  text-align: center;
+}
+
+.head {
+  color: #ffffff;
+  background-color: #2e2e2e;
+}
+
+.cell {
+  padding: 8px 16px;
+  border: 1px solid #2e2e2e;
+}
+
+.row td:first-child {
+  text-align: left;
+  text-transform: capitalize;
+}
+
+.row:nth-child(even) {
+  background-color: #d4d4d4;
+}

@@ -1,0 +1,61 @@
+.profile {
+  width: 360px;
+  max-width: 100%;
+  border: 2px solid #2e2e2e;
+  border-radius: 8px;
+  background-color: #fafafa;
+  overflow: hidden;
+}
+
+.description {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 16px 16px 24px;
+}
+
+.avatar {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  margin-bottom: 16px;
+}
+
+.name {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.info {
+  font-size: 18px;
+  color: #757575;
+}
+
+.stats {
+  display: flex;
+  border-top: 2px solid #8a8a8a;
+  background-color: #d4d4d4;
+}
+
+.item {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 16px 8px;
+}
+
+.item:not(:last-child) {
+  border-right: 2px solid #8a8a8a;
+}
+
+.label {
+  font-size: 18px;
+}
+
+.quantity {
+  font-size: 20px;
+  font-weight: 700;
+}
